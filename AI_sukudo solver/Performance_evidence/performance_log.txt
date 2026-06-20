@@ -1,0 +1,95 @@
+========================================================================
+AI SUDOKU SOLVER & EVALUATOR — PERFORMANCE LOG
+CSC202 Artificial Intelligence | UET New Campus Lahore
+Generated : 2026-06-07 13:42:58
+========================================================================
+
+------------------------------------------------------------------------
+DIFFICULTY : EASY   |   Clues: 36   |   Empty cells: 45
+------------------------------------------------------------------------
+Algorithm                Solved   Time (s)     States     Backtracks   Steps Rec.
+------------------------------------------------------------------------
+Backtracking             YES      0.0068       189        144          334       
+AC-3 + MRV               YES      0.0459       45         0            91        
+Forward Checking         YES      0.0414       82         37           132       
+Simulated Annealing      YES      0.1632       1610       5673         9          violations=0
+
+------------------------------------------------------------------------
+DIFFICULTY : MEDIUM   |   Clues: 30   |   Empty cells: 51
+------------------------------------------------------------------------
+Algorithm                Solved   Time (s)     States     Backtracks   Steps Rec.
+------------------------------------------------------------------------
+Backtracking             YES      0.0021       243        192          436       
+AC-3 + MRV               YES      0.0408       51         0            103       
+Forward Checking         YES      0.0882       154        103          290       
+Simulated Annealing      NO       2.0353       4282       87817        13         violations=4
+
+------------------------------------------------------------------------
+DIFFICULTY : HARD   |   Clues: 26   |   Empty cells: 55
+------------------------------------------------------------------------
+Algorithm                Solved   Time (s)     States     Backtracks   Steps Rec.
+------------------------------------------------------------------------
+Backtracking             YES      7.7631       145220     145165       290386    
+AC-3 + MRV               YES      0.0651       82         27           191       
+Forward Checking         YES      12.3270      22254      22199        51885     
+Simulated Annealing      NO       2.0784       3521       88578        10         violations=3
+
+------------------------------------------------------------------------
+DIFFICULTY : EXPERT   |   Clues: 17   |   Empty cells: 64
+------------------------------------------------------------------------
+Algorithm                Solved   Time (s)     States     Backtracks   Steps Rec.
+------------------------------------------------------------------------
+Backtracking             YES      0.0464       1676       1612         3289      
+AC-3 + MRV               YES      0.0549       64         0            129       
+Forward Checking         YES      0.1847       360        296          771       
+Simulated Annealing      YES      0.2320       2317       8430         10         violations=0
+
+========================================================================
+SUMMARY — FASTEST ALGORITHM PER DIFFICULTY
+========================================================================
+Difficulty Fastest                  Time (s)     States     Backtracks
+------------------------------------------------------------------------
+Easy       Backtracking             0.0068       189        144
+Medium     Backtracking             0.0021       243        192
+Hard       AC-3 + MRV               0.0651       82         27
+Expert     Backtracking             0.0464       1676       1612
+
+========================================================================
+DETAILED METRICS BY METRIC TYPE
+========================================================================
+
+--- SOLVE TIME (seconds) ---
+          Backtracking        AC-3 + MRV          Forward Checking    Simulated Annealin  
+------------------------------------------------------------------------
+Easy      0.0068              0.0459              0.0414              0.1632              
+Medium    0.0021              0.0408              0.0882              2.0353              
+Hard      7.7631              0.0651              12.3270             2.0784              
+Expert    0.0464              0.0549              0.1847              0.2320              
+
+--- STATES EXPLORED ---
+          Backtracking        AC-3 + MRV          Forward Checking    Simulated Annealin  
+------------------------------------------------------------------------
+Easy      189                 45                  82                  1610                
+Medium    243                 51                  154                 4282                
+Hard      145220              82                  22254               3521                
+Expert    1676                64                  360                 2317                
+
+--- BACKTRACKS ---
+          Backtracking        AC-3 + MRV          Forward Checking    Simulated Annealin  
+------------------------------------------------------------------------
+Easy      144                 0                   37                  5673                
+Medium    192                 0                   103                 87817               
+Hard      145165              27                  22199               88578               
+Expert    1612                0                   296                 8430                
+
+========================================================================
+NOTES
+========================================================================
+* Each run uses a freshly generated puzzle; results vary slightly between runs.
+* Simulated Annealing Backtracks = rejected swap proposals (different semantics).
+* Steps Rec. = animation snapshots captured (max 300 per solve).
+* AC-3+MRV backtracks of 0 on Easy = solution found without any dead ends.
+* Hard Backtracking and Forward Checking are slow due to exponential search cost.
+========================================================================
+END OF LOG
+========================================================================
